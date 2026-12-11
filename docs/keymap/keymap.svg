@@ -1511,17 +1511,17 @@ tspan         { fill: inherit; }
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key ghost"/>
 <text x="0" y="0" class="key ghost tap">W</text>
 </g>
-<g transform="translate(196, 84)" class="key ghost keypos-15">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key ghost"/>
-<text x="0" y="0" class="key ghost tap">E</text>
+<g transform="translate(196, 84)" class="key fkey keypos-15">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key fkey"/>
+<text x="0" y="0" class="key fkey tap">F14</text>
 </g>
 <g transform="translate(252, 91)" class="key fkey keypos-16">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key fkey"/>
-<text x="0" y="0" class="key fkey tap">F7</text>
+<text x="0" y="0" class="key fkey tap">F15</text>
 </g>
 <g transform="translate(308, 98)" class="key fkey keypos-17">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key fkey"/>
-<text x="0" y="0" class="key fkey tap">F8</text>
+<text x="0" y="0" class="key fkey tap">F16</text>
 </g>
 <g transform="translate(616, 98)" class="key ghost keypos-18">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key ghost"/>
@@ -1560,17 +1560,17 @@ tspan         { fill: inherit; }
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key ghost"/>
 <text x="0" y="0" class="key ghost tap">S</text>
 </g>
-<g transform="translate(196, 140)" class="key ghost keypos-27">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key ghost"/>
-<text x="0" y="0" class="key ghost tap">D</text>
+<g transform="translate(196, 140)" class="key fkey keypos-27">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key fkey"/>
+<text x="0" y="0" class="key fkey tap">F17</text>
 </g>
 <g transform="translate(252, 147)" class="key fkey keypos-28">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key fkey"/>
-<text x="0" y="0" class="key fkey tap">F9</text>
+<text x="0" y="0" class="key fkey tap">F18</text>
 </g>
 <g transform="translate(308, 154)" class="key fkey keypos-29">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key fkey"/>
-<text x="0" y="0" class="key fkey tap">F10</text>
+<text x="0" y="0" class="key fkey tap">F19</text>
 </g>
 <g transform="translate(616, 154)" class="key ghost keypos-30">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key ghost"/>
@@ -1608,17 +1608,17 @@ tspan         { fill: inherit; }
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key ghost"/>
 <text x="0" y="0" class="key ghost tap">X</text>
 </g>
-<g transform="translate(196, 196)" class="key ghost keypos-39">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key ghost"/>
-<text x="0" y="0" class="key ghost tap">C</text>
+<g transform="translate(196, 196)" class="key fkey keypos-39">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key fkey"/>
+<text x="0" y="0" class="key fkey tap">F20</text>
 </g>
 <g transform="translate(252, 203)" class="key fkey keypos-40">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key fkey"/>
-<text x="0" y="0" class="key fkey tap">F11</text>
+<text x="0" y="0" class="key fkey tap">F21</text>
 </g>
 <g transform="translate(308, 210)" class="key fkey keypos-41">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key fkey"/>
-<text x="0" y="0" class="key fkey tap">F12</text>
+<text x="0" y="0" class="key fkey tap">F22</text>
 </g>
 <g transform="translate(382, 186) rotate(45.0)" class="key ghost keypos-42">
 <rect rx="6" ry="6" x="-27" y="-27" width="55" height="55" class="key ghost"/>
